@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Py7tw8gyXug=",
+  "success": true,
+  "projectFilePath": "/Users/abbascsk/Developer/certificates/ms_full_stack_dev/course05/UserManagementAPI/UserManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "/Users/abbascsk/.nuget/packages/microsoft.aspnetcore.openapi/10.0.0/microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "/Users/abbascsk/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
